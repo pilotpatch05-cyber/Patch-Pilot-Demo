@@ -1,3 +1,4 @@
+# Shopping cart monetary precision improvement
 class ShoppingCart:
     def __init__(self):
         self.items = []
