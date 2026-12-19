@@ -596,3 +596,134 @@ nav {
     font-size: 24px;
   }
 }
+
+/* Dark Mode Support */
+:root.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.dark .app {
+  background: #0f172a;
+}
+
+.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
+}
+
+.dark .brand-icon {
+  background: #6366f1;
+}
+
+.dark .nav-item {
+  color: #94a3b8;
+}
+
+.dark .nav-item:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+.dark .nav-item.active {
+  background: #312e81;
+  color: #e0e7ff;
+}
+
+.dark .semester-card {
+  background: #312e8130;
+  color: #c7d2fe;
+}
+
+.dark .header {
+  background: #1e293b;
+  border-bottom-color: #334155;
+}
+
+.dark .breadcrumb strong {
+  color: #f1f5f9;
+}
+
+.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.dark .search-box input {
+  color: #f1f5f9;
+}
+
+.dark .icon-button:hover {
+  background: #334155;
+}
+
+.dark .notification-panel {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 8px 30px #00000060;
+}
+
+.dark .notification-panel strong {
+  color: #f1f5f9;
+}
+
+.dark .avatar {
+  background: #312e81;
+  color: #c7d2fe;
+}
+
+.dark .profile strong {
+  color: #f1f5f9;
+}
+
+.dark .stat-card,
+.dark .course-card,
+.dark .panel {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark .stat-card h2,
+.dark .course-card h3,
+.dark .panel h2,
+.dark .section-heading h2 {
+  color: #f1f5f9;
+}
+
+.dark .stat-card > span,
+.dark .stat-card small,
+.dark .course-card p,
+.dark .list-details span,
+.dark .list-time {
+  color: #94a3b8;
+}
+
+.dark .list-row {
+  border-bottom-color: #334155;
+}
+
+.dark .list-details strong {
+  color: #f1f5f9;
+}
+
+.dark .progress-track {
+  background: #334155;
+}
+
+.dark .blue { background: #1e3a8a; color: #93c5fd; }
+.dark .purple { background: #4c1d95; color: #c4b5fd; }
+.dark .green { background: #064e3b; color: #6ee7b7; }
+.dark .orange { background: #7c2d12; color: #fdba74; }
+
+.dark .progress-fill.blue { background: #3b82f6; }
+.dark .progress-fill.purple { background: #8b5cf6; }
+.dark .progress-fill.green { background: #22c55e; }
+
+.dark .due-label {
+  background: #431407;
+  color: #fb923c;
+}

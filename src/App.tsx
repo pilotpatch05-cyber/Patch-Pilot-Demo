@@ -12,9 +12,12 @@ import {
   ArrowUpRight,
   Menu,
   X,
+  Sun,
+  Moon,
 } from 'lucide-react'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './App.css'
+import { useDarkMode } from './hooks/useDarkMode'
 
 const courses = [
   {
@@ -64,6 +67,15 @@ function App() {
   const [search, setSearch] = useState('')
   const [mobileOpen, setMobileOpen] = useState(false)
   const [notificationsOpen, setNotificationsOpen] = useState(false)
+  const { isDarkMode, toggle } = useDarkMode()
+
+  useEffect(() => {
+    if (isDarkMode) {
+      document.documentElement.classList.add('dark')
+    } else {
+      document.documentElement.classList.remove('dark')
+    }
+  }, [isDarkMode])
 
   const matches = (value: string) =>
     value.toLowerCase().includes(search.toLowerCase())
@@ -140,6 +152,14 @@ function App() {
                 onChange={(e) => setSearch(e.target.value)}
               />
             </div>
+
+            <button
+              className="icon-button"
+              aria-label="Toggle dark mode"
+              onClick={toggle}
+            >
+              {isDarkMode ? <Sun size={21} /> : <Moon size={21} />}
+            </button>
 
             <div className="notification-wrapper">
               <button
