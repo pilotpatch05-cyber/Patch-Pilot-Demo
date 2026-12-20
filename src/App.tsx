@@ -12,8 +12,11 @@ import {
   ArrowUpRight,
   Menu,
   X,
+  Sun,
+  Moon,
 } from 'lucide-react'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { useDarkMode } from './hooks/useDarkMode'
 import './App.css'
 
 const courses = [
@@ -65,11 +68,21 @@ function App() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [notificationsOpen, setNotificationsOpen] = useState(false)
 
+  const { isDarkMode, toggle: toggleDarkMode } = useDarkMode()
+
+  useEffect(() => {
+    if (isDarkMode) {
+      document.body.classList.add('dark')
+    } else {
+      document.body.classList.remove('dark')
+    }
+  }, [isDarkMode])
+
   const matches = (value: string) =>
     value.toLowerCase().includes(search.toLowerCase())
 
   return (
-    <div className="app">
+    <div className={`app ${isDarkMode ? 'dark' : ''}`}>
       <aside className={`sidebar ${mobileOpen ? 'open' : ''}`}>
         <div className="brand">
           <div className="brand-icon">
@@ -132,6 +145,15 @@ function App() {
           </div>
 
           <div className="header-actions">
+            <button
+              className="icon-button theme-toggle-button"
+              aria-label="Toggle dark mode"
+              onClick={toggleDarkMode}
+              title={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}
+            >
+              {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
+            </button>
+
             <div className="search-box">
               <Search size={18} />
               <input
@@ -231,7 +253,7 @@ function App() {
               <div className="section-heading">
                 <h2>My Courses</h2>
                 {activePage === 'Overview' && (
-                  <button onClick={() => setActivePage('My Courses')}>
+                  <button className="view-all-btn" onClick={() => setActivePage('My Courses')}>
                     View all <ArrowUpRight size={16} />
                   </button>
                 )}

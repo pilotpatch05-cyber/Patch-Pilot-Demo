@@ -1,6 +1,9 @@
 .app {
   display: flex;
   min-height: 100vh;
+  background: #f5f7fb;
+  color: #1e293b;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .sidebar {
@@ -13,6 +16,7 @@
   flex-direction: column;
   padding: 28px 18px;
   z-index: 30;
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .brand {
@@ -74,11 +78,12 @@ nav {
   text-align: left;
   font-size: 14px;
   font-weight: 500;
-  transition: background 0.2s;
+  transition: background 0.2s, color 0.2s;
 }
 
 .nav-item:hover {
   background: #f1f5f9;
+  color: #1e293b;
 }
 
 .nav-item.active {
@@ -133,6 +138,7 @@ nav {
   padding: 0 32px;
   background: white;
   border-bottom: 1px solid #e5e9f0;
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .breadcrumb {
@@ -159,6 +165,7 @@ nav {
   border-radius: 9px;
   padding: 10px 13px;
   color: #94a3b8;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .search-box input {
@@ -179,10 +186,12 @@ nav {
   width: 36px;
   height: 36px;
   border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
 }
 
 .icon-button:hover {
   background: #f1f5f9;
+  color: #1e293b;
 }
 
 .notification-wrapper {
@@ -300,6 +309,7 @@ nav {
   border-radius: 13px;
   padding: 22px;
   box-shadow: 0 3px 12px #0f172a04;
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .stat-icon,
@@ -370,7 +380,7 @@ nav {
   letter-spacing: -0.4px;
 }
 
-.section-heading button {
+.section-heading button.view-all-btn {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -500,6 +510,124 @@ nav {
   border-radius: 6px;
   font-size: 10px;
   white-space: nowrap;
+}
+
+/* Dark Mode Overrides */
+body.dark,
+.app.dark {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.app.dark .sidebar {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.app.dark .brand strong {
+  color: #f8fafc;
+}
+
+.app.dark .nav-item {
+  color: #94a3b8;
+}
+
+.app.dark .nav-item:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
+.app.dark .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
+}
+
+.app.dark .semester-card {
+  background: #1e1b4b;
+  color: #818cf8;
+}
+
+.app.dark .header {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.app.dark .breadcrumb strong {
+  color: #f8fafc;
+}
+
+.app.dark .breadcrumb {
+  color: #64748b;
+}
+
+.app.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
+  color: #94a3b8;
+}
+
+.app.dark .search-box input {
+  color: #f8fafc;
+}
+
+.app.dark .icon-button {
+  color: #94a3b8;
+}
+
+.app.dark .icon-button:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
+.app.dark .notification-panel {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f8fafc;
+  box-shadow: 0 8px 30px #00000055;
+}
+
+.app.dark .notification-panel p {
+  color: #94a3b8;
+}
+
+.app.dark .profile span {
+  color: #94a3b8;
+}
+
+.app.dark .profile strong {
+  color: #f8fafc;
+}
+
+.app.dark .stat-card,
+.app.dark .course-card,
+.app.dark .panel {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 3px 12px #00000022;
+}
+
+.app.dark .stat-card > span,
+.app.dark .stat-card small,
+.app.dark .course-code,
+.app.dark .course-card p,
+.app.dark .progress-label,
+.app.dark .list-time {
+  color: #94a3b8;
+}
+
+.app.dark .stat-card h2,
+.app.dark .course-card h3,
+.app.dark .list-details strong,
+.app.dark .section-heading h2 {
+  color: #f8fafc;
+}
+
+.app.dark .progress-track {
+  background: #334155;
+}
+
+.app.dark .list-row {
+  border-bottom-color: #334155;
 }
 
 .mobile-menu,
