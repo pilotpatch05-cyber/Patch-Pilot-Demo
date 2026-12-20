@@ -1,6 +1,14 @@
 .app {
   display: flex;
   min-height: 100vh;
+  background: #f5f7fb;
+  color: #1e293b;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark-mode {
+  background: #0f172a;
+  color: #f8fafc;
 }
 
 .sidebar {
@@ -13,6 +21,12 @@
   flex-direction: column;
   padding: 28px 18px;
   z-index: 30;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark-mode .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
 }
 
 .brand {
@@ -39,12 +53,21 @@
   letter-spacing: -0.7px;
 }
 
+.app.dark-mode .brand strong {
+  color: #f8fafc;
+}
+
 .brand span,
 .profile span {
   display: block;
   font-size: 12px;
   color: #8490a3;
   margin-top: 4px;
+}
+
+.app.dark-mode .brand span,
+.app.dark-mode .profile span {
+  color: #94a3b8;
 }
 
 .nav-label {
@@ -74,17 +97,31 @@ nav {
   text-align: left;
   font-size: 14px;
   font-weight: 500;
-  transition: background 0.2s;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark-mode .nav-item {
+  color: #94a3b8;
 }
 
 .nav-item:hover {
   background: #f1f5f9;
 }
 
+.app.dark-mode .nav-item:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
 .nav-item.active {
   background: #eeedff;
   color: #4f46e5;
   font-weight: 600;
+}
+
+.app.dark-mode .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
 }
 
 .sidebar-footer {
@@ -99,6 +136,12 @@ nav {
   color: #4f46e5;
   border-radius: 12px;
   padding: 18px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark-mode .semester-card {
+  background: #1e1b4b;
+  color: #818cf8;
 }
 
 .semester-card strong {
@@ -133,6 +176,12 @@ nav {
   padding: 0 32px;
   background: white;
   border-bottom: 1px solid #e5e9f0;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark-mode .header {
+  background: #1e293b;
+  border-bottom-color: #334155;
 }
 
 .breadcrumb {
@@ -142,6 +191,10 @@ nav {
 
 .breadcrumb strong {
   color: #334155;
+}
+
+.app.dark-mode .breadcrumb strong {
+  color: #f8fafc;
 }
 
 .header-actions {
@@ -159,6 +212,12 @@ nav {
   border-radius: 9px;
   padding: 10px 13px;
   color: #94a3b8;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark-mode .search-box {
+  background: #0f172a;
+  border-color: #334155;
 }
 
 .search-box input {
@@ -170,6 +229,10 @@ nav {
   font-size: 13px;
 }
 
+.app.dark-mode .search-box input {
+  color: #f8fafc;
+}
+
 .icon-button {
   display: grid;
   place-items: center;
@@ -179,10 +242,20 @@ nav {
   width: 36px;
   height: 36px;
   border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark-mode .icon-button {
+  color: #94a3b8;
 }
 
 .icon-button:hover {
   background: #f1f5f9;
+}
+
+.app.dark-mode .icon-button:hover {
+  background: #334155;
+  color: #f8fafc;
 }
 
 .notification-wrapper {
@@ -210,6 +283,13 @@ nav {
   border-radius: 12px;
   box-shadow: 0 8px 30px #0f172a15;
   z-index: 20;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark-mode .notification-panel {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 8px 30px #00000055;
 }
 
 .notification-panel p {
@@ -217,6 +297,11 @@ nav {
   font-size: 13px;
   margin-top: 12px;
   line-height: 1.6;
+}
+
+.app.dark-mode .notification-panel p,
+.app.dark-mode .notification-panel strong {
+  color: #f8fafc;
 }
 
 .profile {
@@ -237,8 +322,17 @@ nav {
   font-weight: 700;
 }
 
+.app.dark-mode .avatar {
+  background: #312e81;
+  color: #818cf8;
+}
+
 .profile strong {
   font-size: 13px;
+}
+
+.app.dark-mode .profile strong {
+  color: #f8fafc;
 }
 
 .main-content {
@@ -300,6 +394,15 @@ nav {
   border-radius: 13px;
   padding: 22px;
   box-shadow: 0 3px 12px #0f172a04;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark-mode .stat-card,
+.app.dark-mode .course-card,
+.app.dark-mode .panel {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 3px 12px #00000033;
 }
 
 .stat-icon,
@@ -322,9 +425,19 @@ nav {
   color: #3b82f6;
 }
 
+.app.dark-mode .blue {
+  background: #1e3a8a55;
+  color: #60a5fa;
+}
+
 .purple {
   background: #f1eaff;
   color: #8b5cf6;
+}
+
+.app.dark-mode .purple {
+  background: #581c8755;
+  color: #a78bfa;
 }
 
 .green {
@@ -332,9 +445,19 @@ nav {
   color: #16a34a;
 }
 
+.app.dark-mode .green {
+  background: #064e3b55;
+  color: #4ade80;
+}
+
 .orange {
   background: #fff1e1;
   color: #ea580c;
+}
+
+.app.dark-mode .orange {
+  background: #7c2d1255;
+  color: #fb923c;
 }
 
 .stat-card > span {
@@ -342,10 +465,21 @@ nav {
   font-size: 13px;
 }
 
+.app.dark-mode .stat-card > span {
+  color: #94a3b8;
+}
+
 .stat-card h2 {
   font-size: 29px;
   margin: 8px 0;
   letter-spacing: -1px;
+}
+
+.app.dark-mode .stat-card h2,
+.app.dark-mode .course-card h3,
+.app.dark-mode .list-details strong,
+.app.dark-mode .section-heading h2 {
+  color: #f8fafc;
 }
 
 .stat-card small {
@@ -370,7 +504,7 @@ nav {
   letter-spacing: -0.4px;
 }
 
-.section-heading button {
+.section-heading button.view-all-btn {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -378,6 +512,10 @@ nav {
   background: transparent;
   font-size: 12px;
   font-weight: 600;
+}
+
+.app.dark-mode .section-heading button.view-all-btn {
+  color: #818cf8;
 }
 
 .section-heading > svg {
@@ -412,6 +550,10 @@ nav {
   font-size: 13px;
 }
 
+.app.dark-mode .course-card p {
+  color: #94a3b8;
+}
+
 .progress-label {
   display: flex;
   justify-content: space-between;
@@ -421,11 +563,19 @@ nav {
   color: #64748b;
 }
 
+.app.dark-mode .progress-label {
+  color: #94a3b8;
+}
+
 .progress-track {
   height: 7px;
   background: #edf0f5;
   border-radius: 10px;
   overflow: hidden;
+}
+
+.app.dark-mode .progress-track {
+  background: #334155;
 }
 
 .progress-fill {
@@ -458,6 +608,11 @@ nav {
   gap: 12px;
   padding: 15px 0;
   border-bottom: 1px solid #edf0f5;
+  transition: border-color 0.2s;
+}
+
+.app.dark-mode .list-row {
+  border-bottom-color: #334155;
 }
 
 .list-row:last-child {
@@ -493,6 +648,10 @@ nav {
   white-space: nowrap;
 }
 
+.app.dark-mode .list-time {
+  color: #94a3b8;
+}
+
 .due-label {
   background: #fff1e1;
   color: #c2410c;
@@ -500,6 +659,11 @@ nav {
   border-radius: 6px;
   font-size: 10px;
   white-space: nowrap;
+}
+
+.app.dark-mode .due-label {
+  background: #7c2d1255;
+  color: #fb923c;
 }
 
 .mobile-menu,
