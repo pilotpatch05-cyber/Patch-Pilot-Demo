@@ -1,6 +1,98 @@
 .app {
   display: flex;
   min-height: 100vh;
+  background: #f5f7fb;
+  color: #1e293b;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app.dark {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.app.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
+}
+
+.app.dark .nav-item {
+  color: #94a3b8;
+}
+
+.app.dark .nav-item:hover {
+  background: #273548;
+}
+
+.app.dark .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
+}
+
+.app.dark .brand span,
+.app.dark .profile span,
+.app.dark .breadcrumb,
+.app.dark .breadcrumb strong,
+.app.dark .stat-card > span,
+.app.dark .stat-card small,
+.app.dark .course-card p,
+.app.dark .course-code,
+.app.dark .progress-label,
+.app.dark .list-details span,
+.app.dark .list-time,
+.app.dark .copyright {
+  color: #94a3b8;
+}
+
+.app.dark .header {
+  background: #1e293b;
+  border-bottom-color: #334155;
+}
+
+.app.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
+  color: #94a3b8;
+}
+
+.app.dark .search-box input {
+  color: #f1f5f9;
+}
+
+.app.dark .icon-button {
+  color: #94a3b8;
+}
+
+.app.dark .icon-button:hover {
+  background: #273548;
+}
+
+.app.dark .notification-panel,
+.app.dark .stat-card,
+.app.dark .course-card,
+.app.dark .panel {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+  box-shadow: 0 3px 12px #00000020;
+}
+
+.app.dark .semester-card {
+  background: #1e1b4b;
+  color: #818cf8;
+}
+
+.app.dark .progress-track {
+  background: #273548;
+}
+
+.app.dark .list-row {
+  border-bottom-color: #273548;
+}
+
+.app.dark .avatar {
+  background: #312e81;
+  color: #c7d2fe;
 }
 
 .sidebar {
