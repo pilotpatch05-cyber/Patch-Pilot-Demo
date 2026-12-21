@@ -3,6 +3,97 @@
   min-height: 100vh;
 }
 
+body.dark {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+body.dark .app {
+  background: #0f172a;
+}
+
+body.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
+}
+
+body.dark .brand strong {
+  color: #f8fafc;
+}
+
+body.dark .nav-item {
+  color: #94a3b8;
+}
+
+body.dark .nav-item:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
+body.dark .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
+}
+
+body.dark .semester-card {
+  background: #1e1b4b;
+  color: #818cf8;
+}
+
+body.dark .header {
+  background: #1e293b;
+  border-bottom-color: #334155;
+}
+
+body.dark .breadcrumb strong {
+  color: #f8fafc;
+}
+
+body.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
+  color: #94a3b8;
+}
+
+body.dark .search-box input {
+  color: #f8fafc;
+}
+
+body.dark .icon-button {
+  color: #94a3b8;
+}
+
+body.dark .icon-button:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
+body.dark .notification-panel,
+body.dark .stat-card,
+body.dark .course-card,
+body.dark .panel {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f8fafc;
+  box-shadow: 0 3px 12px #00000020;
+}
+
+body.dark .stat-card > span,
+body.dark .course-card p,
+body.dark .list-details span,
+body.dark .list-time,
+body.dark .progress-label {
+  color: #94a3b8;
+}
+
+body.dark .progress-track {
+  background: #334155;
+}
+
+body.dark .list-row {
+  border-bottom-color: #334155;
+}
+
 .sidebar {
   width: 245px;
   background: #ffffff;
