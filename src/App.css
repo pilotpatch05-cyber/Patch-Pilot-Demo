@@ -1,6 +1,14 @@
 .app {
   display: flex;
   min-height: 100vh;
+  background: #f5f7fb;
+  color: #1e293b;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark {
+  background: #0f172a;
+  color: #f8fafc;
 }
 
 .sidebar {
@@ -13,6 +21,12 @@
   flex-direction: column;
   padding: 28px 18px;
   z-index: 30;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
 }
 
 .brand {
@@ -37,6 +51,10 @@
   display: block;
   font-size: 19px;
   letter-spacing: -0.7px;
+}
+
+.app.dark .brand strong {
+  color: #f8fafc;
 }
 
 .brand span,
@@ -74,17 +92,31 @@ nav {
   text-align: left;
   font-size: 14px;
   font-weight: 500;
-  transition: background 0.2s;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark .nav-item {
+  color: #94a3b8;
 }
 
 .nav-item:hover {
   background: #f1f5f9;
 }
 
+.app.dark .nav-item:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
 .nav-item.active {
   background: #eeedff;
   color: #4f46e5;
   font-weight: 600;
+}
+
+.app.dark .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
 }
 
 .sidebar-footer {
@@ -99,6 +131,12 @@ nav {
   color: #4f46e5;
   border-radius: 12px;
   padding: 18px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark .semester-card {
+  background: #172554;
+  color: #93c5fd;
 }
 
 .semester-card strong {
@@ -133,6 +171,12 @@ nav {
   padding: 0 32px;
   background: white;
   border-bottom: 1px solid #e5e9f0;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark .header {
+  background: #1e293b;
+  border-bottom-color: #334155;
 }
 
 .breadcrumb {
@@ -142,6 +186,10 @@ nav {
 
 .breadcrumb strong {
   color: #334155;
+}
+
+.app.dark .breadcrumb strong {
+  color: #f8fafc;
 }
 
 .header-actions {
@@ -159,6 +207,12 @@ nav {
   border-radius: 9px;
   padding: 10px 13px;
   color: #94a3b8;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
 }
 
 .search-box input {
@@ -170,6 +224,10 @@ nav {
   font-size: 13px;
 }
 
+.app.dark .search-box input {
+  color: #f8fafc;
+}
+
 .icon-button {
   display: grid;
   place-items: center;
@@ -179,10 +237,20 @@ nav {
   width: 36px;
   height: 36px;
   border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark .icon-button {
+  color: #94a3b8;
 }
 
 .icon-button:hover {
   background: #f1f5f9;
+}
+
+.app.dark .icon-button:hover {
+  background: #334155;
+  color: #f8fafc;
 }
 
 .notification-wrapper {
@@ -210,6 +278,17 @@ nav {
   border-radius: 12px;
   box-shadow: 0 8px 30px #0f172a15;
   z-index: 20;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark .notification-panel {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 8px 30px #00000050;
+}
+
+.notification-panel strong {
+  color: inherit;
 }
 
 .notification-panel p {
@@ -217,6 +296,10 @@ nav {
   font-size: 13px;
   margin-top: 12px;
   line-height: 1.6;
+}
+
+.app.dark .notification-panel p {
+  color: #94a3b8;
 }
 
 .profile {
@@ -235,6 +318,11 @@ nav {
   color: #4338ca;
   font-size: 13px;
   font-weight: 700;
+}
+
+.app.dark .avatar {
+  background: #312e81;
+  color: #818cf8;
 }
 
 .profile strong {
@@ -259,6 +347,10 @@ nav {
   color: white;
   border-radius: 17px;
   margin-bottom: 25px;
+}
+
+.app.dark .welcome {
+  background: linear-gradient(110deg, #312e81, #4f46e5);
 }
 
 .eyebrow {
@@ -300,6 +392,15 @@ nav {
   border-radius: 13px;
   padding: 22px;
   box-shadow: 0 3px 12px #0f172a04;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.app.dark .stat-card,
+.app.dark .course-card,
+.app.dark .panel {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 3px 12px #00000030;
 }
 
 .stat-icon,
@@ -322,9 +423,19 @@ nav {
   color: #3b82f6;
 }
 
+.app.dark .blue {
+  background: #1e3a8a55;
+  color: #60a5fa;
+}
+
 .purple {
   background: #f1eaff;
   color: #8b5cf6;
+}
+
+.app.dark .purple {
+  background: #3b076455;
+  color: #a855f7;
 }
 
 .green {
@@ -332,14 +443,28 @@ nav {
   color: #16a34a;
 }
 
+.app.dark .green {
+  background: #064e3b55;
+  color: #4ade80;
+}
+
 .orange {
   background: #fff1e1;
   color: #ea580c;
 }
 
+.app.dark .orange {
+  background: #7c2d1255;
+  color: #fb923c;
+}
+
 .stat-card > span {
   color: #64748b;
   font-size: 13px;
+}
+
+.app.dark .stat-card > span {
+  color: #94a3b8;
 }
 
 .stat-card h2 {
@@ -380,6 +505,10 @@ nav {
   font-weight: 600;
 }
 
+.app.dark .section-heading button {
+  color: #818cf8;
+}
+
 .section-heading > svg {
   color: #94a3b8;
 }
@@ -412,6 +541,10 @@ nav {
   font-size: 13px;
 }
 
+.app.dark .course-card p {
+  color: #94a3b8;
+}
+
 .progress-label {
   display: flex;
   justify-content: space-between;
@@ -421,11 +554,19 @@ nav {
   color: #64748b;
 }
 
+.app.dark .progress-label {
+  color: #94a3b8;
+}
+
 .progress-track {
   height: 7px;
   background: #edf0f5;
   border-radius: 10px;
   overflow: hidden;
+}
+
+.app.dark .progress-track {
+  background: #334155;
 }
 
 .progress-fill {
@@ -458,6 +599,11 @@ nav {
   gap: 12px;
   padding: 15px 0;
   border-bottom: 1px solid #edf0f5;
+  transition: border-color 0.2s;
+}
+
+.app.dark .list-row {
+  border-bottom-color: #334155;
 }
 
 .list-row:last-child {
@@ -493,6 +639,10 @@ nav {
   white-space: nowrap;
 }
 
+.app.dark .list-time {
+  color: #94a3b8;
+}
+
 .due-label {
   background: #fff1e1;
   color: #c2410c;
@@ -500,6 +650,11 @@ nav {
   border-radius: 6px;
   font-size: 10px;
   white-space: nowrap;
+}
+
+.app.dark .due-label {
+  background: #7c2d1255;
+  color: #fb923c;
 }
 
 .mobile-menu,
@@ -528,7 +683,7 @@ nav {
 @media (max-width: 800px) {
   .sidebar {
     transform: translateX(-100%);
-    transition: transform 0.25s;
+    transition: transform 0.25s, background 0.2s, border-color 0.2s;
   }
 
   .sidebar.open {
