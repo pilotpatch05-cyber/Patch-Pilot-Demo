@@ -12,8 +12,11 @@ import {
   ArrowUpRight,
   Menu,
   X,
+  Sun,
+  Moon,
 } from 'lucide-react'
 import { useState } from 'react'
+import { useDarkMode } from './hooks/useDarkMode'
 import './App.css'
 
 const courses = [
@@ -64,12 +67,13 @@ function App() {
   const [search, setSearch] = useState('')
   const [mobileOpen, setMobileOpen] = useState(false)
   const [notificationsOpen, setNotificationsOpen] = useState(false)
+  const { isDarkMode, toggle: toggleDarkMode } = useDarkMode()
 
   const matches = (value: string) =>
     value.toLowerCase().includes(search.toLowerCase())
 
   return (
-    <div className="app">
+    <div className={`app ${isDarkMode ? 'dark' : ''}`}>
       <aside className={`sidebar ${mobileOpen ? 'open' : ''}`}>
         <div className="brand">
           <div className="brand-icon">
@@ -132,6 +136,14 @@ function App() {
           </div>
 
           <div className="header-actions">
+            <button
+              className="icon-button"
+              aria-label="Toggle Dark Mode"
+              onClick={toggleDarkMode}
+            >
+              {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
+            </button>
+
             <div className="search-box">
               <Search size={18} />
               <input
