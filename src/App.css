@@ -1,6 +1,9 @@
 .app {
   display: flex;
   min-height: 100vh;
+  background: #f5f7fb;
+  color: #1e293b;
+  transition: background 0.2s, color 0.2s;
 }
 
 .sidebar {
@@ -13,6 +16,7 @@
   flex-direction: column;
   padding: 28px 18px;
   z-index: 30;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .brand {
@@ -74,7 +78,7 @@ nav {
   text-align: left;
   font-size: 14px;
   font-weight: 500;
-  transition: background 0.2s;
+  transition: background 0.2s, color 0.2s;
 }
 
 .nav-item:hover {
@@ -133,6 +137,7 @@ nav {
   padding: 0 32px;
   background: white;
   border-bottom: 1px solid #e5e9f0;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .breadcrumb {
@@ -159,6 +164,7 @@ nav {
   border-radius: 9px;
   padding: 10px 13px;
   color: #94a3b8;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .search-box input {
@@ -179,6 +185,7 @@ nav {
   width: 36px;
   height: 36px;
   border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
 }
 
 .icon-button:hover {
@@ -300,6 +307,7 @@ nav {
   border-radius: 13px;
   padding: 22px;
   box-shadow: 0 3px 12px #0f172a04;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .stat-icon,
@@ -505,6 +513,89 @@ nav {
 .mobile-menu,
 .overlay {
   display: none;
+}
+
+/* Dark mode styling overrides */
+.app.dark {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.app.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
+}
+
+.app.dark .brand span,
+.app.dark .profile span,
+.app.dark .nav-label,
+.app.dark .copyright,
+.app.dark .breadcrumb,
+.app.dark .search-box,
+.app.dark .stat-card > span,
+.app.dark .stat-card small,
+.app.dark .course-code,
+.app.dark .course-card p,
+.app.dark .progress-label,
+.app.dark .list-details span,
+.app.dark .list-time,
+.app.dark .section-heading > svg {
+  color: #94a3b8;
+}
+
+.app.dark .breadcrumb strong,
+.app.dark .search-box input,
+.app.dark .profile strong,
+.app.dark .stat-card h2,
+.app.dark .course-card h3,
+.app.dark .section-heading h2,
+.app.dark .list-details strong {
+  color: #f8fafc;
+}
+
+.app.dark .nav-item {
+  color: #94a3b8;
+}
+
+.app.dark .nav-item:hover {
+  background: #334155;
+  color: #f8fafc;
+}
+
+.app.dark .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
+}
+
+.app.dark .semester-card {
+  background: #1e1b4b;
+  color: #818cf8;
+}
+
+.app.dark .header,
+.app.dark .stat-card,
+.app.dark .course-card,
+.app.dark .panel,
+.app.dark .notification-panel {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.app.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.app.dark .icon-button:hover {
+  background: #334155;
+}
+
+.app.dark .progress-track {
+  background: #334155;
+}
+
+.app.dark .list-row {
+  border-bottom-color: #334155;
 }
 
 @media (max-width: 1150px) {
