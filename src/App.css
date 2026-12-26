@@ -370,7 +370,7 @@ nav {
   letter-spacing: -0.4px;
 }
 
-.section-heading button {
+.section-heading button.view-all-btn {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -505,6 +505,128 @@ nav {
 .mobile-menu,
 .overlay {
   display: none;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.app.dark {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.app.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
+  color: #f1f5f9;
+}
+
+.app.dark .nav-item {
+  color: #94a3b8;
+}
+
+.app.dark .nav-item:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+.app.dark .nav-item.active {
+  background: #312e81;
+  color: #818cf8;
+}
+
+.app.dark .semester-card {
+  background: #1e1b4b;
+  color: #818cf8;
+}
+
+.app.dark .workspace {
+  background: #0f172a;
+}
+
+.app.dark .header {
+  background: #1e293b;
+  border-bottom-color: #334155;
+}
+
+.app.dark .breadcrumb strong {
+  color: #f1f5f9;
+}
+
+.app.dark .breadcrumb {
+  color: #94a3b8;
+}
+
+.app.dark .search-box {
+  background: #0f172a;
+  border-color: #334155;
+  color: #94a3b8;
+}
+
+.app.dark .search-box input {
+  color: #f1f5f9;
+}
+
+.app.dark .icon-button {
+  color: #94a3b8;
+}
+
+.app.dark .icon-button:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+.app.dark .notification-panel {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+.app.dark .notification-panel p {
+  color: #94a3b8;
+}
+
+.app.dark .profile strong {
+  color: #f1f5f9;
+}
+
+.app.dark .stat-card,
+.app.dark .course-card,
+.app.dark .panel {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+  box-shadow: 0 3px 12px #00000020;
+}
+
+.app.dark .stat-card > span,
+.app.dark .course-card p,
+.app.dark .progress-label,
+.app.dark .list-details span,
+.app.dark .list-time {
+  color: #94a3b8;
+}
+
+.app.dark .section-heading h2,
+.app.dark .stat-card h2,
+.app.dark .course-card h3,
+.app.dark .list-details strong {
+  color: #f1f5f9;
+}
+
+.app.dark .section-heading button.view-all-btn {
+  color: #818cf8;
+}
+
+.app.dark .progress-track {
+  background: #334155;
+}
+
+.app.dark .list-row {
+  border-bottom-color: #334155;
 }
 
 @media (max-width: 1150px) {
